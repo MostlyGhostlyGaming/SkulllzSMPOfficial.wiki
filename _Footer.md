@@ -1,1 +1,1 @@
-q
+_SkulllzSMP is officially owned and ran by shiny_umbreon672#5389 over on [discord](https://discord.gg/aj4swYWdjm). This page is managed and ran by Prestige Inc._
