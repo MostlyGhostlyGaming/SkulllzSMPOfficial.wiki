@@ -48,10 +48,14 @@ Canon Lives: **3**
 
 ## dragonko
 
-.addField('Character:', 'Dragon person thing')
-            .addField('Good To Evil Scale:', 'Lawful')
-            .addField('Extra Thoughts:', 'Changes Color Depending On Emotion')
-            .addField('Canon Lives:', '**2**\nTook own life out of sadness')
+Character: Dragon person thing
+
+Good To Evil Scale: Lawful
+
+Extra Thoughts:', 'Changes Color Depending On Emotion
+
+Canon Lives: **2**
+Took own life out of sadness
 
 ## blaze
 
