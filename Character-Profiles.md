@@ -1,93 +1,115 @@
 ## Update Note
 
-If your profile is incorrect here, 
+If your profile is incorrect here, report it [here](https://github.com/MostlyGhostlyGaming/SkulllzSMPOfficial/issues)
 
 ## Shiny
 
-Character: Demon-human hybrid
+**Character:** Demon-human hybrid
 
-Good To Evil Scale: Evil
+**Good To Evil Scale:** Evil
 
-Extra Thoughts: Will be ruthless if I am wronged
+**Extra Thoughts:** Will be ruthless if I am wronged
 
-Canon Lives: **2**
+**Canon Lives:** 2
 
-Lost life to BlazeLive in the first war of the smp
+_Lost life to BlazeLive in the first war of the smp_
 
 ## Krymson
 
-Character: human cursed with a mysterious crown
+**Character:** human cursed with a mysterious crown
 
-Good To Evil Scale: Evil
+**Good To Evil Scale:** Evil
 
-Extra Thoughts: doesn't put much trust into people
+**Extra Thoughts:** doesn't put much trust into people
 
-Canon Lives: **3**
+**Canon Lives:** 3
 
 ## monkee
 
-Character: N/A
+**Character:** N/A
 
-Good To Evil Scale: Angel
+**Good To Evil Scale:** Angel
 
-Extra Thoughts: N/A
+**Extra Thoughts:** N/A
 
-Canon Lives: **2**
+*Canon Lives:* 2
 
-Lost life to shiny during the first war of the smp
+_Lost life to shiny during the first war of the smp_
 
 ## snoop
 
-Character: total normie
+**Character:** total normie
 
-Good To Evil Scale: Angel
+**Good To Evil Scale:** Angel
 
-Extra Thoughts: N/A
+**Extra Thoughts:** N/A
 
-Canon Lives: **3**
+**Canon Lives:** 3
 
 ## dragonko
 
-Character: Dragon person thing
+**Character:** Dragon person thing
 
-Good To Evil Scale: Lawful
+**Good To Evil Scale:** Lawful
 
-Extra Thoughts:', 'Changes Color Depending On Emotion
+**Extra Thoughts:** Changes Color Depending On Emotion
 
-Canon Lives: **2**
-Took own life out of sadness
+**Canon Lives:** 2
+
+_Took own life out of sadness_
 
 ## blaze
 
-.addField('Character:', 'Is a blaze wow so amazing')
-            .addField('Good To Evil Scale:', 'Chaotic')
-            .addField('Extra Thoughts:', 'N/A')
-            .addField('Canon Lives:', '**2**\nLost a life to shinys dogs in the first of war of the smp')
+**Character:** Is a blaze wow so amazing
+
+**Good To Evil Scale:** Chaotic
+
+**Extra Thoughts:** N/A
+
+**Canon Lives:** 2
+
+_Lost a life to shinys dogs in the first of war of the smp_
 
 ## zetawik
 
-.addField('Character:', 'Is a ancient builder')
-            .addField('Good To Evil Scale:', 'Neutral')
-            .addField('Extra Thoughts:', 'I am a multi dimensional being who is great Pigicle. I have abilities but they don\'t seem to work in this world')
-            .addField('Canon Lives:', '**2**\nLost a life to BlazeLive in the mountain battle')
+**Character:** Is a ancient builder
+
+**Good To Evil Scale:** Neutral
+
+**Extra Thoughts:** I am a multi dimensional being who is great Pigicle. I have abilities but they don\'t seem to work in this world
+
+**Canon Lives:** 2
+
+_Lost a life to BlazeLive in the mountain battle_
 
 ## wolfe
 
-.addField('Character:', 'DemiGod')
-            .addField('Good To Evil Scale:', 'Evil')
-            .addField('Extra Thoughts:', 'Lucifer eats souls')
-            .addField('Canon Lives:', '**3**')
+**Character:** DemiGod
+
+**Good To Evil Scale:** Evil
+
+**Extra Thoughts:** Lucifer eats souls
+
+**Canon Lives:** 3
 
 ## awaiten
 
-.addField('Character:', 'Is a phantom')
-            .addField('Good To Evil Scale:', 'Chaotic')
-            .addField('Extra Thoughts:', 'Emporer of canada, loves cats')
-            .addField('Canon Lives:', '**2**\nawaiten lost a life to a creeper while chaos was happening. How disapointing')
+**Character:** Is a phantom
+
+**Good To Evil Scale:** Chaotic
+
+**Extra Thoughts:** Emporer of canada, loves cats
+
+**Canon Lives:** 2
+
+_awaiten lost a life to a creeper while chaos was happening. How disapointing_
 
 ## gumtaken
 
-.addField('Character:', 'Human')
-            .addField('Good To Evil Scale:', 'Evil')
-            .addField('Extra Thoughts:', 'I am someone who wants to rule the server')
-            .addField('Canon Lives:', '**3**')
+**Character:** Human
+
+**Good To Evil Scale:** Evil
+
+**Extra Thoughts:** I am someone who wants to rule the server
+
+**Canon Lives:** 3
