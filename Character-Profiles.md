@@ -1,4 +1,4 @@
-## Update Note
+## _Update Note_
 
 If your profile is incorrect here, report it [here](https://github.com/MostlyGhostlyGaming/SkulllzSMPOfficial/issues)
 
